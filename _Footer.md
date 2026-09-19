@@ -1,1 +1,1 @@
-内容按 [CC BY-SA 4.0](https://github.com/CacinieP/pure-mathematics-primer/blob/main/LICENSE) 共享。源版本：[eec5308](https://github.com/CacinieP/pure-mathematics-primer/commit/eec530819757b3d6c670f77be77edaa9ee780cfe)。请在源仓库修改正文，再重新生成 Wiki。
+内容按 [CC BY-SA 4.0](https://github.com/CacinieP/pure-mathematics-primer/blob/main/LICENSE) 共享。源版本：[3232e62](https://github.com/CacinieP/pure-mathematics-primer/commit/3232e6239dda586e3feb4a31c565443a84b4a57b)。请在源仓库修改正文，再重新生成 Wiki。
